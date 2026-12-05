@@ -189,3 +189,6 @@ Ideen: Luftanhalten (Vitomir Maričić 29:03), Kami Rita Sherpa (Everest 32x), w
 - Vorlage Lebensgeschichte: rekorde/cartoon/calment_src (Frau-Figur: Bart ausgeblendet ueber Bartfarbe 0xb5562a, Dutt, Kleid; Haarfarbe pro Szene im update setzen; Jahreszahl-HUD; Velo; Torte; Oldtimer, Doppeldecker, Rakete).
 - Vorlage Fahrzeug/Rennbahn: rekorde/cartoon/wheelie_src (Oval-Bahn, Roller ohne Marke, Fahrer, Uhr-HUD). ElevenLabs Stand 30.11.: ca. 35'500 von 131'000 Zeichen verbraucht.
 - Vorlage Flugzeug: rekorde/cartoon/flug_src (Dreirumpf-Flugzeug ohne Logos, Piste mit Palmen, Weltkugel mit Flugroute, Cockpit mit flackernden Anzeigen, Notlandung mit Rauch).
+
+## PAUSE
+- Loris 5.12.2026 14:45: Dauerauftrag fuer 1 Woche gestoppt. Wiederaufnahme geplant am 12.12. 14:45 (Erinnerung eingeplant). Eingeplant sind Videos bis 14.12. 19:00.
